@@ -1,0 +1,10 @@
+{
+  "id": "search-escape",
+  "name": "Search Escape",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Press Escape to switch the sidebar from Search back to Files and focus your active note.",
+  "author": "Alexander Diachenko",
+  "authorUrl": "https://github.com/adiachenko",
+  "isDesktopOnly": false
+}
