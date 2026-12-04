@@ -1,29 +1,3 @@
-/*
- * Search Escape — Obsidian plugin
- *
- * Requirements:
- * - When the Search tab is visible in the same sidebar tab group as File
- *   Explorer, pressing Escape switches the sidebar back to File Explorer and
- *   restores focus to the most recent main-area note.
- * - Works both while focus is inside the Search view (e.g. right after
- *   Cmd+Shift+F) and after focus has moved back into a note while the sidebar
- *   is still left on Search.
- * - Never intercepts Escape already handled by Obsidian modals, menus,
- *   suggestion popovers, in-file search, or Vim mode, and ignores form inputs
- *   outside the Search view.
- * - Stay zero-dependency and buildless: plain CommonJS `main.js` +
- *   `manifest.json` only, compatible with both desktop and mobile Obsidian.
- *
- * Maintenance notes:
- * - Obsidian attaches its keymap listener on `window` in the capture phase at
- *   startup. Registering our `window` keydown listener in the capture phase
- *   afterwards means we run after Obsidian's keymap scopes (respecting
- *   `event.defaultPrevented` for modals, menus, and suggestion popovers) but
- *   before CodeMirror's target-phase Escape handler prevents default.
- * - Relies on `leaf.parent` matching between the Search and File Explorer
- *   leaves and on Obsidian's `HTMLElement.prototype.isShown()` helper.
- */
-
 const { Plugin } = require("obsidian");
 
 class SearchEscapePlugin extends Plugin {

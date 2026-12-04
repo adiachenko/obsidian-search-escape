@@ -17,7 +17,3 @@ No build step is required.
 
 1. Copy `main.js` and `manifest.json` into `<your-vault>/.obsidian/plugins/search-escape/`.
 2. In Obsidian, disable **Restricted mode** under **Settings → Community plugins** and enable **Search Escape**.
-
-## Maintenance
-
-See the header comment in [`main.js`](main.js) for implementation and event-order notes.
